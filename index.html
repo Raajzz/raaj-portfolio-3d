@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Raaj Kumar, software engineer building Web3 and production backend systems.">
+<meta name="description" content="Raaj Kumar, software engineer building backend platforms, data pipelines and a Web3 dApp.">
 <title>Raaj Kumar Portfolio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -104,22 +104,21 @@
     <div class="col">
       <p class="label">Block 01 · Genesis</p>
       <h1>Raaj Kumar</h1>
-      <p class="lede">Software engineer who writes Solidity and also runs production backends. I built a pay-per-listen music dApp on Ethereum, and at Bright Money I run identity checks, payments and messaging at millions of requests a month.</p>
+      <p class="lede">Software engineer at Bright Money. I build KYC, payments, messaging and data pipelines that handle millions of requests a month. I have also built a pay-per-listen music dApp on Ethereum and an LLM tool that answers questions about a codebase.</p>
       <div class="actions">
         <a class="btn primary" href="https://github.com/Raajzz" target="_blank" rel="noopener">GitHub</a>
         <a class="btn" href="https://linkedin.com/in/raaj-kumar-s" target="_blank" rel="noopener">LinkedIn</a>
         <button class="btn" type="button" data-goto="5">Contact</button>
       </div>
-      <div class="facts"><span>Bangalore, India</span><span>Open to relocation</span><span>Immediate joiner</span></div>
+      <div class="facts"><span>Bangalore, India</span><span>Software Development Engineer</span><span>Python · Django · Kafka · Airflow</span></div>
     </div>
   </section>
 
   <section data-block>
     <div class="col">
-      <p class="label">Block 02 · Web3</p>
+      <p class="label">Block 02 · Web3 project</p>
       <h2>Dappify</h2>
       <div class="panel">
-        <span class="flag">Flagship</span>
         <div class="head"><h3>Decentralized music streaming dApp</h3><span class="when">2023</span></div>
         <p class="role">Solo build · Solidity · Hardhat · Ethers.js · React</p>
         <ul class="b">
@@ -141,19 +140,21 @@
         <div class="head"><h3>Bright Money</h3><span class="when">Apr 2024 – Present</span></div>
         <p class="role">Software Development Engineer · Bangalore</p>
         <ul class="b">
-          <li><strong>Unified KYC service.</strong> Lifted the pass rate from 89.8% to 93.8% (projected $990K a year) and removed about 10K manual reviews a month. It is an orchestrator over IDology, LexisNexis and Persona with pluggable adapters and Redis-cached rules.</li>
-          <li><strong>WMS payments tool.</strong> About 3M API requests a month on Django REST. Added Google OAuth sign-in and rebuilt refunds, transfers and disbursements with the Builder pattern.</li>
-          <li><strong>Communications platform.</strong> 20M+ messages a month across email, SMS and push. Retries on Kafka and Celery recovered about 11K failed emails monthly.</li>
-          <li><strong>Alerts cleanup.</strong> Cleared nearly 20,000 unresolved alerts across 15 services, with design and code reviews almost daily.</li>
+          <li><strong>Unified KYC service.</strong> Led the design and build using Agentic AI. The pass rate went from 89.8% to 93.8%, projected to add around $1 million a year in revenue, and about 10K manual reviews a month disappeared.</li>
+          <li><strong>Subscription detection.</strong> Raised coverage by about 3–4% for around 2,200 users a month by revamping the transaction ingestion pipeline and fixing late and out-of-order transactions at the source.</li>
+          <li><strong>User communications.</strong> Owned the platform that sends over 20M messages a month. The retry mechanism I built recovers around 11K failed emails every month.</li>
+          <li><strong>Ads integration pipeline.</strong> Sends over 200K events a day through an idempotent asynchronous system on Kafka and Celery, feeding the growth engine.</li>
+          <li><strong>WMS operations tool.</strong> Owned and developed it, handling about 3M API requests a month. Revamped the payments module with the builder pattern, object-oriented design and DRY methodology.</li>
+          <li><strong>ETL pipeline.</strong> Shipped it with 10 sources using Airflow DAGs, PySpark on EMR and a custom Chromium scraper. Migrated 200+ EMR Spark jobs from SSH to EMR Steps.</li>
         </ul>
       </div>
       <div class="panel">
         <div class="head"><h3>Bright Money, Full Stack Intern</h3><span class="when">Oct 2023 – Apr 2024</span></div>
-        <ul class="b"><li>Saved banking ops 3–4 hours a day and cut rent-reporting application time by 75% by rebuilding the proof of authorization and rent reporting dashboards.</li></ul>
+        <ul class="b"><li>Saved the team 3–4 hours a day by refactoring the proof of authorization dashboard for banking operations.</li><li>Reduced the time taken for an application by 75% by building the rent reporting dashboard for the operations team.</li></ul>
       </div>
       <div class="panel">
         <div class="head"><h3>Kleiba, Backend Intern</h3><span class="when">Jun – Sep 2022</span></div>
-        <ul class="b"><li>Secured a blog content REST API with JWT and cookie-based authentication and authorization (Node.js, MongoDB).</li></ul>
+        <ul class="b"><li>Developed a blog content retrieval and an authentication and authorization system using JWT and browser cookies.</li></ul>
       </div>
     </div>
   </section>
@@ -161,21 +162,21 @@
   <section data-block>
     <div class="col">
       <p class="label">Block 04 · Shipped</p>
-      <h2>Other things I have built</h2>
+      <h2>More projects</h2>
       <div class="panel">
         <div class="head"><h3>Maritimer</h3><span class="when">Live</span></div>
-        <p class="role">Port call management platform</p>
+        <p class="role">Django · DRF · PostgreSQL · React · TypeScript · Firebase Auth · Cloudflare R2 · Docker</p>
         <ul class="b">
-          <li>Live full-stack platform for ship owners, port agents and merchants, built with Agentic AI on Django REST Framework, React and TypeScript.</li>
-          <li>Firebase Authentication, role-based authorization and <strong>109 backend tests</strong>. Covers PDA/FDA, multi-currency settlement, disputes and vendor invoices.</li>
+          <li>Full-stack marine application that improves collaboration between ship owners, port agents and port merchants in the Indian waterways ecosystem.</li>
+          <li>Added chat, PDF invoices and cost estimates (PDA, FDA), Cloudflare R2 file storage, Firebase sign-in and <strong>109 backend tests</strong>.</li>
         </ul>
         <div class="links"><a href="https://maritimer-sage.vercel.app" target="_blank" rel="noopener">Live site ↗</a><a href="https://github.com/Raajzz/maritimer" target="_blank" rel="noopener">Source ↗</a></div>
       </div>
       <div class="panel">
-        <div class="head"><h3>Tickstream</h3><span class="when">Live</span></div>
-        <p class="role">Real-time crypto market pipeline in Go</p>
-        <ul class="b"><li>Binance WebSocket feed into indicators, alerts and paper-trading strategies, with a live SSE dashboard.</li></ul>
-        <div class="links"><a href="https://tickstream.fly.dev" target="_blank" rel="noopener">Live site ↗</a><a href="https://github.com/Raajzz/tickstream" target="_blank" rel="noopener">Source ↗</a></div>
+        <div class="head"><h3>Repo Atlas</h3><span class="when">Patent work</span></div>
+        <p class="role">Python · Weaviate · OpenAI · LangChain · Git</p>
+        <ul class="b"><li>Q&amp;A system for understanding any codebase, using a vector database, LLM APIs and LangChain.</li></ul>
+        <div class="links"><a href="https://github.com/Raajzz/Repo-Atlas" target="_blank" rel="noopener">Source ↗</a></div>
       </div>
     </div>
   </section>
@@ -186,10 +187,10 @@
       <h2>What I work with</h2>
       <div class="panel">
         <dl class="stack" style="margin:0">
-          <div><dt>Web3</dt><dd style="margin:0">Solidity, smart contracts, Ethereum, Hardhat, Ethers.js, MetaMask, dApps, on-chain events</dd></div>
-          <div><dt>Backend</dt><dd style="margin:0">Python, Django REST Framework, Node.js, Express, REST APIs, Celery, Kafka, Redis</dd></div>
-          <div><dt>Frontend and data</dt><dd style="margin:0">React, TypeScript, JavaScript, Tailwind CSS, PostgreSQL, MongoDB, SQL</dd></div>
-          <div><dt>Infra</dt><dd style="margin:0">AWS, Docker, Kubernetes, OAuth, JWT, scalability and reliability work</dd></div>
+          <div><dt>Languages</dt><dd style="margin:0">Python, JavaScript, TypeScript, SQL, Java (basics), C++ (basics), Go (basics)</dd></div>
+          <div><dt>Backend and frontend</dt><dd style="margin:0">Django, Django REST Framework, Celery, Node.js, Express.js, REST APIs, gRPC, React, Redux</dd></div>
+          <div><dt>Data and messaging</dt><dd style="margin:0">PostgreSQL, MongoDB, Redis, Kafka, RabbitMQ, PySpark, Airflow, Apache Iceberg, Pandas</dd></div>
+          <div><dt>Cloud and tools</dt><dd style="margin:0">AWS (EC2, S3, RDS, EMR), Docker, CI/CD, Linux, Git, Grafana, Claude Code, Cursor, LangChain</dd></div>
         </dl>
       </div>
     </div>
@@ -208,7 +209,9 @@
         </div>
         <ul class="b" style="margin-top:22px">
           <li>AWS Certified Solutions Architect, Associate.</li>
-          <li>Impact Maestro (Apr 2026) and Sprint Star ×4 at Bright Money. 500+ competitive programming problems solved.</li>
+          <li>Impact Maestro award at Bright Money for the transaction sequencing project.</li>
+          <li>Sprint Star award four times at Bright Money, for communication and growth systems, payments migration and data ingestion.</li>
+          <li>Solved 500+ problems across LeetCode, CodeChef, Codeforces and GeeksforGeeks.</li>
           <li>B.Tech Computer Science, Vellore Institute of Technology, CGPA 8.83/10 (2020 – 2024).</li>
         </ul>
       </div>
